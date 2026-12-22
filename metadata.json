@@ -1,0 +1,6 @@
+{
+  "name": "HealthGuard AI",
+  "description": "AI-based healthcare risk estimation and preventive health assistant trained on the public Pima Indians Diabetes Dataset with multilingual support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
